@@ -1,0 +1,4 @@
+source;share/mover/local_setup.bash
+source;share/mover/local_setup.dsv
+source;share/mover/local_setup.sh
+source;share/mover/local_setup.zsh

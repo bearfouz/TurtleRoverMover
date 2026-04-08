@@ -1,0 +1,26 @@
+[35m[1mConsolidate compiler generated dependencies of target rover_subscriber[0m
+[35m[1mConsolidate compiler generated dependencies of target rover_publisher[0m
+[ 50%] Built target rover_subscriber
+[ 75%] [32mBuilding CXX object CMakeFiles/rover_publisher.dir/src/rmov_pub.cpp.o[0m
+[100%] [32m[1mLinking CXX executable rover_publisher[0m
+[100%] Built target rover_publisher
+-- Install configuration: ""
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/lib/mover/rover_publisher
+-- Set runtime path of "/home/kage/temp_fouzturtlemover_ws/install/mover/lib/mover/rover_publisher" to ""
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/lib/mover/rover_subscriber
+-- Set runtime path of "/home/kage/temp_fouzturtlemover_ws/install/mover/lib/mover/rover_subscriber" to ""
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/ament_index/resource_index/package_run_dependencies/mover
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/ament_index/resource_index/parent_prefix_path/mover
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/environment/ament_prefix_path.sh
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/environment/ament_prefix_path.dsv
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/environment/path.sh
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/environment/path.dsv
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/local_setup.bash
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/local_setup.sh
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/local_setup.zsh
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/local_setup.dsv
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/package.dsv
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/ament_index/resource_index/packages/mover
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/cmake/moverConfig.cmake
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/cmake/moverConfig-version.cmake
+-- Installing: /home/kage/temp_fouzturtlemover_ws/install/mover/share/mover/package.xml

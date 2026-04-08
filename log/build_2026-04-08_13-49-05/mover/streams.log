@@ -1,0 +1,112 @@
+[0.010s] Invoking command in '/home/kage/temp_fouzturtlemover_ws/build/mover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kage/ros2_ws/install/webots_robot:/home/kage/ros2_ws/install/transmitter:/home/kage/ros2_ws/install/receiver:/home/kage/ros2_ws/install/erc_bot_urdf_v4_description:/home/kage/ros2_ws/install/erc_bot_urdf_v2_description:/home/kage/ros2_ws/install/erc_arm_urdf_v2_description:/home/kage/ros2_ws/install/drubotara_urdf_v20_description:/home/kage/simple_robot_ws/install/simple_navigation:/home/kage/simple_robot_ws/install/simple_nav2_planner:/home/kage/simple_robot_ws/install/simple_clouds:/home/kage/simple_robot_ws/install/mt_unity_sim:/home/kage/simple_robot_ws/install/ros_tcp_endpoint:/home/kage/simple_robot_ws/install/nav_stack:/home/kage/simple_robot_ws/install/mt_led_indicator:/home/kage/ublox_ws/install/ublox_gui_logger:/home/kage/turtlebot3_ws/install/turtlebot3_teleop:/home/kage/turtlebot3_ws/install/turtlebot3_example:/home/kage/mt11-controls/install/rover_node:/home/kage/mt11-controls/install/control_node:/opt/ros/humble /usr/bin/cmake /home/kage/temp_fouzturtlemover_ws/src/mover -DCMAKE_INSTALL_PREFIX=/home/kage/temp_fouzturtlemover_ws/install/mover
+[0.033s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.244s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.289s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.292s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.299s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.311s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.327s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.368s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.372s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.528s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.588s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.609s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.781s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.781s] -- Configured cppcheck include dirs: 
+[0.782s] -- Configured cppcheck exclude dirs and/or files: 
+[0.783s] -- Added test 'lint_cmake' to check CMake code style
+[0.786s] -- Added test 'uncrustify' to check C / C++ code style
+[0.786s] -- Configured uncrustify additional arguments: 
+[0.787s] -- Added test 'xmllint' to check XML markup files
+[0.791s] -- Configuring done
+[0.805s] -- Generating done
+[0.811s] -- Build files have been written to: /home/kage/temp_fouzturtlemover_ws/build/mover
+[0.823s] Invoked command in '/home/kage/temp_fouzturtlemover_ws/build/mover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kage/ros2_ws/install/webots_robot:/home/kage/ros2_ws/install/transmitter:/home/kage/ros2_ws/install/receiver:/home/kage/ros2_ws/install/erc_bot_urdf_v4_description:/home/kage/ros2_ws/install/erc_bot_urdf_v2_description:/home/kage/ros2_ws/install/erc_arm_urdf_v2_description:/home/kage/ros2_ws/install/drubotara_urdf_v20_description:/home/kage/simple_robot_ws/install/simple_navigation:/home/kage/simple_robot_ws/install/simple_nav2_planner:/home/kage/simple_robot_ws/install/simple_clouds:/home/kage/simple_robot_ws/install/mt_unity_sim:/home/kage/simple_robot_ws/install/ros_tcp_endpoint:/home/kage/simple_robot_ws/install/nav_stack:/home/kage/simple_robot_ws/install/mt_led_indicator:/home/kage/ublox_ws/install/ublox_gui_logger:/home/kage/turtlebot3_ws/install/turtlebot3_teleop:/home/kage/turtlebot3_ws/install/turtlebot3_example:/home/kage/mt11-controls/install/rover_node:/home/kage/mt11-controls/install/control_node:/opt/ros/humble /usr/bin/cmake /home/kage/temp_fouzturtlemover_ws/src/mover -DCMAKE_INSTALL_PREFIX=/home/kage/temp_fouzturtlemover_ws/install/mover
+[0.827s] Invoking command in '/home/kage/temp_fouzturtlemover_ws/build/mover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kage/ros2_ws/install/webots_robot:/home/kage/ros2_ws/install/transmitter:/home/kage/ros2_ws/install/receiver:/home/kage/ros2_ws/install/erc_bot_urdf_v4_description:/home/kage/ros2_ws/install/erc_bot_urdf_v2_description:/home/kage/ros2_ws/install/erc_arm_urdf_v2_description:/home/kage/ros2_ws/install/drubotara_urdf_v20_description:/home/kage/simple_robot_ws/install/simple_navigation:/home/kage/simple_robot_ws/install/simple_nav2_planner:/home/kage/simple_robot_ws/install/simple_clouds:/home/kage/simple_robot_ws/install/mt_unity_sim:/home/kage/simple_robot_ws/install/ros_tcp_endpoint:/home/kage/simple_robot_ws/install/nav_stack:/home/kage/simple_robot_ws/install/mt_led_indicator:/home/kage/ublox_ws/install/ublox_gui_logger:/home/kage/turtlebot3_ws/install/turtlebot3_teleop:/home/kage/turtlebot3_ws/install/turtlebot3_example:/home/kage/mt11-controls/install/rover_node:/home/kage/mt11-controls/install/control_node:/opt/ros/humble /usr/bin/cmake --build /home/kage/temp_fouzturtlemover_ws/build/mover -- -j12 -l12
+[0.908s] [ 25%] [32mBuilding CXX object CMakeFiles/rover_subscriber.dir/src/rmov_sub.cpp.o[0m
+[0.910s] [ 50%] [32mBuilding CXX object CMakeFiles/rover_publisher.dir/src/rmov_pub.cpp.o[0m
+[2.905s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:[m[K In lambda function:
+[2.905s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:24:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.905s]    24 |             if (input == 'w') [01;31m[Kdirection[m[K = "forward";
+[2.905s]       |                               [01;31m[K^~~~~~~~~[m[K
+[2.905s]       |                               [32m[Ksigaction[m[K
+[2.908s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:25:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.909s]    25 |             else if (input == 's') [01;31m[Kdirection[m[K = "backward";
+[2.909s]       |                                    [01;31m[K^~~~~~~~~[m[K
+[2.909s]       |                                    [32m[Ksigaction[m[K
+[2.912s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:26:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.912s]    26 |             else if (input == 'a') [01;31m[Kdirection[m[K = "left";
+[2.912s]       |                                    [01;31m[K^~~~~~~~~[m[K
+[2.912s]       |                                    [32m[Ksigaction[m[K
+[2.915s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:27:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.915s]    27 |             else if (input == 'd') [01;31m[Kdirection[m[K = "right";
+[2.915s]       |                                    [01;31m[K^~~~~~~~~[m[K
+[2.915s]       |                                    [32m[Ksigaction[m[K
+[2.918s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:28:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.918s]    28 |             else [01;31m[Kdirection[m[K = "stop";
+[2.918s]       |                  [01;31m[K^~~~~~~~~[m[K
+[2.918s]       |                  [32m[Ksigaction[m[K
+[2.931s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:[m[K In constructor ‘[01m[KroverPublisher::roverPublisher()[m[K’:
+[2.931s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:32:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+[2.931s]    32 |     publisherObject = this->create_publisher<[01;31m[Kstd_msgs[m[K::msg::String>("/turtle1/cmd_vel", 20);
+[2.931s]       |                                              [01;31m[K^~~~~~~~[m[K
+[2.931s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:32:29:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[2.931s]    32 |     publisherObject = this->[01;31m[Kcreate_publisher<std_msgs::msg::String>[m[K("/turtle1/cmd_vel", 20);
+[2.931s]       |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.931s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:32:68:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KroverPublisher::create_publisher<<expression error> >(const char [17], int)[m[K’
+[2.931s]    32 |     publisherObject = [01;31m[Kthis->create_publisher<std_msgs::msg::String>("/turtle1/cmd_vel", 20)[m[K;
+[2.931s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.931s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[2.931s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[2.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.932s]                  from [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:9[m[K:
+[2.932s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[2.932s]   195 |   [01;36m[Kcreate_publisher[m[K(
+[2.932s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[2.932s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.932s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:32:68:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.932s]    32 |     publisherObject = [01;31m[Kthis->create_publisher<std_msgs::msg::String>("/turtle1/cmd_vel", 20)[m[K;
+[2.932s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.944s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:[m[K In member function ‘[01m[Kvoid roverPublisher::timer_callback()[m[K’:
+[2.944s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:44:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.944s]    44 |     if ([01;31m[Kdirection[m[K == "forward") {
+[2.944s]       |         [01;31m[K^~~~~~~~~[m[K
+[2.944s]       |         [32m[Ksigaction[m[K
+[2.948s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.949s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.949s]                  from [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:9[m[K:
+[2.949s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:63:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kdirection[m[K’ was not declared in this scope; did you mean ‘[01m[Ksigaction[m[K’?
+[2.949s]    63 |     RCLCPP_INFO(this->get_logger(), "moving %s", [01;31m[Kdirection[m[K.c_str());
+[2.949s]       |                                                  [01;31m[K^~~~~~~~~[m[K
+[2.952s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[2.952s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:76:33:[m[K [01;31m[Kerror: [m[K‘[01m[KSimplePublisher[m[K’ was not declared in this scope
+[2.952s]    76 |   rclcpp::spin(std::make_shared<[01;31m[KSimplePublisher[m[K>());
+[2.952s]       |                                 [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.953s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:76:49:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >()[m[K’
+[2.953s]    76 |   rclcpp::spin([01;31m[Kstd::make_shared<SimplePublisher>()[m[K);
+[2.953s]       |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[2.953s] In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+[2.953s]                  from [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:3[m[K:
+[2.953s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+[2.953s]   875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+[2.953s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[2.953s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.953s] [01m[K/home/kage/temp_fouzturtlemover_ws/src/mover/src/rmov_pub.cpp:76:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.953s]    76 |   rclcpp::spin([01;31m[Kstd::make_shared<SimplePublisher>()[m[K);
+[2.953s]       |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.318s] gmake[2]: *** [CMakeFiles/rover_publisher.dir/build.make:76: CMakeFiles/rover_publisher.dir/src/rmov_pub.cpp.o] Error 1
+[3.318s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rover_publisher.dir/all] Error 2
+[3.318s] gmake[1]: *** Waiting for unfinished jobs....
+[7.051s] [ 75%] [32m[1mLinking CXX executable rover_subscriber[0m
+[7.452s] [ 75%] Built target rover_subscriber
+[7.454s] gmake: *** [Makefile:146: all] Error 2
+[7.458s] Invoked command in '/home/kage/temp_fouzturtlemover_ws/build/mover' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kage/ros2_ws/install/webots_robot:/home/kage/ros2_ws/install/transmitter:/home/kage/ros2_ws/install/receiver:/home/kage/ros2_ws/install/erc_bot_urdf_v4_description:/home/kage/ros2_ws/install/erc_bot_urdf_v2_description:/home/kage/ros2_ws/install/erc_arm_urdf_v2_description:/home/kage/ros2_ws/install/drubotara_urdf_v20_description:/home/kage/simple_robot_ws/install/simple_navigation:/home/kage/simple_robot_ws/install/simple_nav2_planner:/home/kage/simple_robot_ws/install/simple_clouds:/home/kage/simple_robot_ws/install/mt_unity_sim:/home/kage/simple_robot_ws/install/ros_tcp_endpoint:/home/kage/simple_robot_ws/install/nav_stack:/home/kage/simple_robot_ws/install/mt_led_indicator:/home/kage/ublox_ws/install/ublox_gui_logger:/home/kage/turtlebot3_ws/install/turtlebot3_teleop:/home/kage/turtlebot3_ws/install/turtlebot3_example:/home/kage/mt11-controls/install/rover_node:/home/kage/mt11-controls/install/control_node:/opt/ros/humble /usr/bin/cmake --build /home/kage/temp_fouzturtlemover_ws/build/mover -- -j12 -l12

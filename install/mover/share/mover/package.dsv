@@ -1,0 +1,8 @@
+source;share/mover/hook/cmake_prefix_path.ps1
+source;share/mover/hook/cmake_prefix_path.dsv
+source;share/mover/hook/cmake_prefix_path.sh
+source;share/mover/local_setup.bash
+source;share/mover/local_setup.dsv
+source;share/mover/local_setup.ps1
+source;share/mover/local_setup.sh
+source;share/mover/local_setup.zsh

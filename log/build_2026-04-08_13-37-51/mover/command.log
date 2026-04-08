@@ -1,0 +1,2 @@
+Invoking command in '/home/kage/temp_fouzturtlemover_ws/build/mover': /usr/bin/cmake /home/kage/temp_fouzturtlemover_ws/src/mover -DCMAKE_INSTALL_PREFIX=/home/kage/temp_fouzturtlemover_ws/install/mover
+Invoked command in '/home/kage/temp_fouzturtlemover_ws/build/mover' returned '1': /usr/bin/cmake /home/kage/temp_fouzturtlemover_ws/src/mover -DCMAKE_INSTALL_PREFIX=/home/kage/temp_fouzturtlemover_ws/install/mover
